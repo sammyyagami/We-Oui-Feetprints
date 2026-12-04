@@ -1328,22 +1328,6 @@
         "Latitude": 25.56719239924227,
         "Longitude": 92.05924212385071
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          91.89014861688447,
-          25.56524892558597
-        ]
-      },
-      "properties": {
-        "OBJECTID": 84,
-        "Name": "suuwbskajshsjalakahsuaashauua",
-        "Latitude": 25.56524892558597,
-        "Longitude": 91.89014861688447
-      }
     }
   ]
 }
