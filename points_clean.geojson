@@ -1328,38 +1328,6 @@
         "Latitude": 25.56719239924227,
         "Longitude": 92.05924212385071
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          91.942133,
-          25.833721
-        ]
-      },
-      "properties": {
-        "OBJECTID": 84,
-        "Name": "Synchronization Test",
-        "Latitude": 25.833721,
-        "Longitude": 91.942133
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          91.942133,
-          25.833721
-        ]
-      },
-      "properties": {
-        "OBJECTID": 85,
-        "Name": "Test Location",
-        "Latitude": 25.833721,
-        "Longitude": 91.942133
-      }
-    }
+    },    
   ]
 }
