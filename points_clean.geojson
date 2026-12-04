@@ -1334,22 +1334,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.8901355425009,
-          25.56512365741011
-        ]
-      },
-      "properties": {
-        "OBJECTID": 84,
-        "Name": "<lummawbah>",
-        "Latitude": 25.56512365741011,
-        "Longitude": 91.8901355425009
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           91.8901353150893,
           25.56512286999061
         ]
