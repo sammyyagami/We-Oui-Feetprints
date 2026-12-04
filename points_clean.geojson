@@ -1328,22 +1328,6 @@
         "Latitude": 25.56719239924227,
         "Longitude": 92.05924212385071
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          91.89019918260155,
-          25.56509760900474
-        ]
-      },
-      "properties": {
-        "OBJECTID": 84,
-        "Name": "shjanaakkahsbakaihshs",
-        "Latitude": 25.56509760900474,
-        "Longitude": 91.89019918260155
-      }
     }
   ]
 }
