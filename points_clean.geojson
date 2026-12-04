@@ -1,0 +1,1333 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89130513092496,
+          25.56649375129248
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "Name": "The Big Bang",
+        "Latitude": 25.56649375129248,
+        "Longitude": 91.89130513092496
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88771771562483,
+          25.57018559836076
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "Name": "Earth",
+        "Latitude": 25.57018559836076,
+        "Longitude": 91.88771771562483
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88317454505372,
+          25.56682416189881
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "Name": "Chest Thumping",
+        "Latitude": 25.56682416189881,
+        "Longitude": 91.88317454505372
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88268203871377,
+          25.56700994292376
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "Name": "Rapido Point",
+        "Latitude": 25.56700994292376,
+        "Longitude": 91.88268203871377
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90541345063058,
+          25.55999176895442
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "Name": "Sanpiau",
+        "Latitude": 25.55999176895442,
+        "Longitude": 91.90541345063058
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89574619563874,
+          25.57041726541543
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "Name": "Book and Brews",
+        "Latitude": 25.57041726541543,
+        "Longitude": 91.89574619563874
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89813150401932,
+          25.56972702520103
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "Name": "First we Feed",
+        "Latitude": 25.56972702520103,
+        "Longitude": 91.89813150401932
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8873555990989,
+          25.57006222206147
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "Name": "kidnap a wife",
+        "Latitude": 25.57006222206147,
+        "Longitude": 91.8873555990989
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88410851368096,
+          25.56827572369582
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "Name": "Supernova",
+        "Latitude": 25.56827572369582,
+        "Longitude": 91.88410851368096
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89440528417352,
+          25.56210238461534
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "Name": "Secret Shop",
+        "Latitude": 25.56210238461534,
+        "Longitude": 91.89440528417352
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88608754532288,
+          25.56580809367365
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "Name": "10 : 15",
+        "Latitude": 25.56580809367365,
+        "Longitude": 91.88608754532288
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88847259556118,
+          25.5671545956209
+        ]
+      },
+      "properties": {
+        "OBJECTID": 12,
+        "Name": "Flamevine",
+        "Latitude": 25.5671545956209,
+        "Longitude": 91.88847259556118
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89002997517977,
+          25.56499443830016
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13,
+        "Name": "Home",
+        "Latitude": 25.56499443830016,
+        "Longitude": 91.89002997517977
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88190883600495,
+          25.66799142179948
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "Name": "Isle of Doggies",
+        "Latitude": 25.66799142179948,
+        "Longitude": 91.88190883600495
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.86165813509079,
+          25.57590723400128
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15,
+        "Name": "Home",
+        "Latitude": 25.57590723400128,
+        "Longitude": 91.86165813509079
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89736585553146,
+          25.56644977735144
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16,
+        "Name": "Sneak Pecks",
+        "Latitude": 25.56644977735144,
+        "Longitude": 91.89736585553146
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8978427925266,
+          25.56698322394082
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17,
+        "Name": "Flamevine",
+        "Latitude": 25.56698322394082,
+        "Longitude": 91.8978427925266
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89175551488185,
+          25.56624164072453
+        ]
+      },
+      "properties": {
+        "OBJECTID": 18,
+        "Name": "Cat Fart",
+        "Latitude": 25.56624164072453,
+        "Longitude": 91.89175551488185
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88198075331822,
+          25.51197493647532
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19,
+        "Name": "I lose Myself",
+        "Latitude": 25.51197493647532,
+        "Longitude": 91.88198075331822
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89740640982423,
+          25.57107972420091
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20,
+        "Name": "Bartholomew",
+        "Latitude": 25.57107972420091,
+        "Longitude": 91.89740640982423
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.82877720893056,
+          25.48156554472772
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21,
+        "Name": "Family Pic",
+        "Latitude": 25.48156554472772,
+        "Longitude": 91.82877720893056
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89046226698508,
+          25.57144426588186
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "Name": "Secret Stories",
+        "Latitude": 25.57144426588186,
+        "Longitude": 91.89046226698508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90333150446779,
+          25.57630106947501
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "Name": "S Tag M Tag",
+        "Latitude": 25.57630106947501,
+        "Longitude": 91.90333150446779
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88692029073886,
+          25.57408479736092
+        ]
+      },
+      "properties": {
+        "OBJECTID": 24,
+        "Name": "Duckles",
+        "Latitude": 25.57408479736092,
+        "Longitude": 91.88692029073886
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88776395343552,
+          25.57435911969091
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25,
+        "Name": "Lah Mon",
+        "Latitude": 25.57435911969091,
+        "Longitude": 91.88776395343552
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88787278716987,
+          25.57398560973096
+        ]
+      },
+      "properties": {
+        "OBJECTID": 26,
+        "Name": "Zui Zui Birthplace",
+        "Latitude": 25.57398560973096,
+        "Longitude": 91.88787278716987
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88461501924697,
+          25.56896567367904
+        ]
+      },
+      "properties": {
+        "OBJECTID": 27,
+        "Name": "Risky Pecks",
+        "Latitude": 25.56896567367904,
+        "Longitude": 91.88461501924697
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9027327405806,
+          25.56683087104793
+        ]
+      },
+      "properties": {
+        "OBJECTID": 28,
+        "Name": "Klae",
+        "Latitude": 25.56683087104793,
+        "Longitude": 91.9027327405806
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.92119547907241,
+          25.5909819478739
+        ]
+      },
+      "properties": {
+        "OBJECTID": 29,
+        "Name": "South Food",
+        "Latitude": 25.5909819478739,
+        "Longitude": 91.92119547907241
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88197673098658,
+          25.56577026027363
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30,
+        "Name": "Can't Help but fall in love again",
+        "Latitude": 25.56577026027363,
+        "Longitude": 91.88197673098658
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.03657900947512,
+          25.68532526015233
+        ]
+      },
+      "properties": {
+        "OBJECTID": 31,
+        "Name": "Dancing on the News",
+        "Latitude": 25.68532526015233,
+        "Longitude": 92.03657900947512
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89227033114987,
+          25.58925577508142
+        ]
+      },
+      "properties": {
+        "OBJECTID": 32,
+        "Name": "valentime",
+        "Latitude": 25.58925577508142,
+        "Longitude": 91.89227033114987
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89969314063546,
+          25.57974557312401
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33,
+        "Name": "Chowking Hazard",
+        "Latitude": 25.57974557312401,
+        "Longitude": 91.89969314063546
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.85725935455473,
+          25.57180072885986
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34,
+        "Name": "Spitting Cobra",
+        "Latitude": 25.57180072885986,
+        "Longitude": 91.85725935455473
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89057989183394,
+          25.56427990445809
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35,
+        "Name": "Slut Roll",
+        "Latitude": 25.56427990445809,
+        "Longitude": 91.89057989183394
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89398876598794,
+          25.57003235337508
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36,
+        "Name": "Labew Bistro Sanpiau",
+        "Latitude": 25.57003235337508,
+        "Longitude": 91.89398876598794
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88913769607508,
+          25.56666403345124
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37,
+        "Name": "Broke Place",
+        "Latitude": 25.56666403345124,
+        "Longitude": 91.88913769607508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88912645820653,
+          25.56634961165591
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38,
+        "Name": "Hotto Choco",
+        "Latitude": 25.56634961165591,
+        "Longitude": 91.88912645820653
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88904715890956,
+          25.56637538975387
+        ]
+      },
+      "properties": {
+        "OBJECTID": 39,
+        "Name": "Sharma",
+        "Latitude": 25.56637538975387,
+        "Longitude": 91.88904715890956
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88691671236901,
+          25.57653947209536
+        ]
+      },
+      "properties": {
+        "OBJECTID": 40,
+        "Name": "Set in Stone",
+        "Latitude": 25.57653947209536,
+        "Longitude": 91.88691671236901
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.87451459188111,
+          25.57822336387783
+        ]
+      },
+      "properties": {
+        "OBJECTID": 41,
+        "Name": "NET",
+        "Latitude": 25.57822336387783,
+        "Longitude": 91.87451459188111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88171179767362,
+          25.5766037751906
+        ]
+      },
+      "properties": {
+        "OBJECTID": 42,
+        "Name": "Snowing Tingmo",
+        "Latitude": 25.5766037751906,
+        "Longitude": 91.88171179767362
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88189465158514,
+          25.66888248083272
+        ]
+      },
+      "properties": {
+        "OBJECTID": 43,
+        "Name": "Error 404",
+        "Latitude": 25.66888248083272,
+        "Longitude": 91.88189465158514
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89934376092802,
+          25.54449163727364
+        ]
+      },
+      "properties": {
+        "OBJECTID": 44,
+        "Name": "You dont know how much you love me",
+        "Latitude": 25.54449163727364,
+        "Longitude": 91.89934376092802
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.06656181932436,
+          25.67388378978206
+        ]
+      },
+      "properties": {
+        "OBJECTID": 45,
+        "Name": "Trapezoid",
+        "Latitude": 25.67388378978206,
+        "Longitude": 92.06656181932436
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.83213985832862,
+          25.78384087635154
+        ]
+      },
+      "properties": {
+        "OBJECTID": 46,
+        "Name": "Lyne on Her",
+        "Latitude": 25.78384087635154,
+        "Longitude": 91.83213985832862
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88621242658692,
+          25.60936050183935
+        ]
+      },
+      "properties": {
+        "OBJECTID": 47,
+        "Name": "Ngan pass beit this time",
+        "Latitude": 25.60936050183935,
+        "Longitude": 91.88621242658692
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.92167237288356,
+          25.5692854487297
+        ]
+      },
+      "properties": {
+        "OBJECTID": 48,
+        "Name": "Hmmmph",
+        "Latitude": 25.5692854487297,
+        "Longitude": 91.92167237288356
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8981378589857,
+          25.56598695689881
+        ]
+      },
+      "properties": {
+        "OBJECTID": 49,
+        "Name": "Sofa king good",
+        "Latitude": 25.56598695689881,
+        "Longitude": 91.8981378589857
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89790762141486,
+          25.56595390414408
+        ]
+      },
+      "properties": {
+        "OBJECTID": 50,
+        "Name": "Moo Moo Top",
+        "Latitude": 25.56595390414408,
+        "Longitude": 91.89790762141486
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89909396255534,
+          25.56593742404482
+        ]
+      },
+      "properties": {
+        "OBJECTID": 51,
+        "Name": "Undies for DADA",
+        "Latitude": 25.56593742404482,
+        "Longitude": 91.89909396255534
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88586919544395,
+          25.56645546056583
+        ]
+      },
+      "properties": {
+        "OBJECTID": 52,
+        "Name": "Cheese Noodles",
+        "Latitude": 25.56645546056583,
+        "Longitude": 91.88586919544395
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88680080668502,
+          25.56708403583673
+        ]
+      },
+      "properties": {
+        "OBJECTID": 53,
+        "Name": "First Kiss View Point",
+        "Latitude": 25.56708403583673,
+        "Longitude": 91.88680080668502
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.85773590425511,
+          25.57005437266861
+        ]
+      },
+      "properties": {
+        "OBJECTID": 54,
+        "Name": "Puri Um",
+        "Latitude": 25.57005437266861,
+        "Longitude": 91.85773590425511
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.85685116513318,
+          25.57037076945374
+        ]
+      },
+      "properties": {
+        "OBJECTID": 55,
+        "Name": "MoMo",
+        "Latitude": 25.57037076945374,
+        "Longitude": 91.85685116513318
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88785649086613,
+          25.56938272867082
+        ]
+      },
+      "properties": {
+        "OBJECTID": 56,
+        "Name": "We do not feed",
+        "Latitude": 25.56938272867082,
+        "Longitude": 91.88785649086613
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88745845482735,
+          25.56985381937048
+        ]
+      },
+      "properties": {
+        "OBJECTID": 57,
+        "Name": "Dog Food",
+        "Latitude": 25.56985381937048,
+        "Longitude": 91.88745845482735
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88702669038531,
+          25.56930627054481
+        ]
+      },
+      "properties": {
+        "OBJECTID": 58,
+        "Name": "High on SSRI",
+        "Latitude": 25.56930627054481,
+        "Longitude": 91.88702669038531
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90468128962688,
+          25.58675352756133
+        ]
+      },
+      "properties": {
+        "OBJECTID": 59,
+        "Name": "Oui jealous of them",
+        "Latitude": 25.58675352756133,
+        "Longitude": 91.90468128962688
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88465643414331,
+          25.56995891873333
+        ]
+      },
+      "properties": {
+        "OBJECTID": 60,
+        "Name": "panipuri Basket of Lies",
+        "Latitude": 25.56995891873333,
+        "Longitude": 91.88465643414331
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8837120928,
+          25.57074270762122
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61,
+        "Name": "Nose Full",
+        "Latitude": 25.57074270762122,
+        "Longitude": 91.8837120928
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.85497039616558,
+          25.56635870306717
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62,
+        "Name": "The Sun Said Kiss",
+        "Latitude": 25.56635870306717,
+        "Longitude": 91.85497039616558
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89402851595581,
+          25.57003904064485
+        ]
+      },
+      "properties": {
+        "OBJECTID": 63,
+        "Name": "Hao is it so good",
+        "Latitude": 25.57003904064485,
+        "Longitude": 91.89402851595581
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90368525843643,
+          25.56248985431269
+        ]
+      },
+      "properties": {
+        "OBJECTID": 64,
+        "Name": "Sneak Pecks",
+        "Latitude": 25.56248985431269,
+        "Longitude": 91.90368525843643
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.944280729742,
+          25.71136446980737
+        ]
+      },
+      "properties": {
+        "OBJECTID": 65,
+        "Name": "1st Birthday",
+        "Latitude": 25.71136446980737,
+        "Longitude": 91.944280729742
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.67199670581164,
+          25.25104349787856
+        ]
+      },
+      "properties": {
+        "OBJECTID": 66,
+        "Name": "Rooted with you",
+        "Latitude": 25.25104349787856,
+        "Longitude": 91.67199670581164
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89950203729195,
+          25.56690926505695
+        ]
+      },
+      "properties": {
+        "OBJECTID": 67,
+        "Name": "Sed Boi",
+        "Latitude": 25.56690926505695,
+        "Longitude": 91.89950203729195
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.85633171912538,
+          25.6605605333606
+        ]
+      },
+      "properties": {
+        "OBJECTID": 68,
+        "Name": "Skoi",
+        "Latitude": 25.6605605333606,
+        "Longitude": 91.85633171912538
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8900573905846,
+          25.56661251933487
+        ]
+      },
+      "properties": {
+        "OBJECTID": 69,
+        "Name": "Money laundering Pizza",
+        "Latitude": 25.56661251933487,
+        "Longitude": 91.8900573905846
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.87688531670888,
+          25.5643410586977
+        ]
+      },
+      "properties": {
+        "OBJECTID": 70,
+        "Name": "Noseless Cat",
+        "Latitude": 25.5643410586977,
+        "Longitude": 91.87688531670888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.87693087878986,
+          25.56444896940503
+        ]
+      },
+      "properties": {
+        "OBJECTID": 71,
+        "Name": "I promise I will do the dishes",
+        "Latitude": 25.56444896940503,
+        "Longitude": 91.87693087878986
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.91283904868395,
+          25.56021371928193
+        ]
+      },
+      "properties": {
+        "OBJECTID": 72,
+        "Name": "I drop You",
+        "Latitude": 25.56021371928193,
+        "Longitude": 91.91283904868395
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90004979930842,
+          25.56696007185588
+        ]
+      },
+      "properties": {
+        "OBJECTID": 73,
+        "Name": "Wokaholic",
+        "Latitude": 25.56696007185588,
+        "Longitude": 91.90004979930842
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88906431499171,
+          25.56733110314846
+        ]
+      },
+      "properties": {
+        "OBJECTID": 74,
+        "Name": "Gingham Gorgeous Replica",
+        "Latitude": 25.56733110314846,
+        "Longitude": 91.88906431499171
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89740671477865,
+          25.57061097356544
+        ]
+      },
+      "properties": {
+        "OBJECTID": 75,
+        "Name": "Aisukooreem",
+        "Latitude": 25.57061097356544,
+        "Longitude": 91.89740671477865
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89720576555064,
+          25.57159418880843
+        ]
+      },
+      "properties": {
+        "OBJECTID": 76,
+        "Name": "Zodiac Drinks",
+        "Latitude": 25.57159418880843,
+        "Longitude": 91.89720576555064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89614941575196,
+          25.57145731813495
+        ]
+      },
+      "properties": {
+        "OBJECTID": 77,
+        "Name": "Misnomers",
+        "Latitude": 25.57145731813495,
+        "Longitude": 91.89614941575196
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8968113588782,
+          25.57158280414481
+        ]
+      },
+      "properties": {
+        "OBJECTID": 78,
+        "Name": "Narrow Burgers",
+        "Latitude": 25.57158280414481,
+        "Longitude": 91.8968113588782
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89613513416357,
+          25.57111801925943
+        ]
+      },
+      "properties": {
+        "OBJECTID": 79,
+        "Name": "Anti Wet Suit",
+        "Latitude": 25.57111801925943,
+        "Longitude": 91.89613513416357
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88286051180175,
+          25.57647164128027
+        ]
+      },
+      "properties": {
+        "OBJECTID": 80,
+        "Name": "I love you like I used to",
+        "Latitude": 25.57647164128027,
+        "Longitude": 91.88286051180175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88255958540667,
+          25.5764821202383
+        ]
+      },
+      "properties": {
+        "OBJECTID": 81,
+        "Name": "I love you but dont talk to me",
+        "Latitude": 25.5764821202383,
+        "Longitude": 91.88255958540667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88001808886338,
+          25.57654290073727
+        ]
+      },
+      "properties": {
+        "OBJECTID": 82,
+        "Name": "Too Good to be True",
+        "Latitude": 25.57654290073727,
+        "Longitude": 91.88001808886338
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.05924212385071,
+          25.56719239924227
+        ]
+      },
+      "properties": {
+        "OBJECTID": 83,
+        "Name": "Untitled placemark",
+        "Latitude": 25.56719239924227,
+        "Longitude": 92.05924212385071
+      }
+    }
+  ]
+}
