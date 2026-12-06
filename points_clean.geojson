@@ -1376,7 +1376,23 @@
         "Latitude": 25.56936466822062,
         "Longitude": 91.89736498212496
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.99514553383847,
+          25.58724630920814
+        ]
+      },
+      "properties": {
+        "OBJECTID": 89,
+        "Name": "Paint(s)",
+        "Latitude": 25.58724630920814,
+        "Longitude": 91.99514553383847
+      }
     }
   ],
-  "feetprints_max_id": 88
+  "feetprints_max_id": 89
 }
