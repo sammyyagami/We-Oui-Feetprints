@@ -1392,7 +1392,23 @@
         "Latitude": 25.58724630920814,
         "Longitude": 91.99514553383847
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88235855223364,
+          25.57496563036813
+        ]
+      },
+      "properties": {
+        "OBJECTID": 90,
+        "Name": "Bappa",
+        "Latitude": 25.57496563036813,
+        "Longitude": 91.88235855223364
+      }
     }
   ],
-  "feetprints_max_id": 89
+  "feetprints_max_id": 90
 }
