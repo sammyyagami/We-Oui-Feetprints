@@ -7317,27 +7317,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            91.85695050380905,
-            25.565800351744144
-          ],
-          [
-            91.85695050380905,
-            25.565800351744144
-          ]
-        ]
-      },
-      "properties": {
-        "OBJECTID": 11,
-        "Name": "Travel network",
-        "Length_m": 0.0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             91.8572820693319,
             25.57181321759245
           ],
@@ -20065,27 +20044,6 @@
         "OBJECTID": 114,
         "Name": "Travel network",
         "Length_m": 18968.67
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            91.90201040256193,
-            25.56452710436957
-          ],
-          [
-            91.90201040256193,
-            25.56452710436957
-          ]
-        ]
-      },
-      "properties": {
-        "OBJECTID": 115,
-        "Name": "Travel network",
-        "Length_m": 0.0
       }
     },
     {
