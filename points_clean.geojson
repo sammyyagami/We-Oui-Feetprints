@@ -1424,7 +1424,23 @@
         "Latitude": 25.5876897378,
         "Longitude": 91.98944184886219
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.96474800981832,
+          25.63206210317767
+        ]
+      },
+      "properties": {
+        "OBJECTID": 92,
+        "Name": "Pine Cone Fight",
+        "Latitude": 25.63206210317767,
+        "Longitude": 91.96474800981832
+      }
     }
   ],
-  "feetprints_max_id": 91
+  "feetprints_max_id": 92
 }
