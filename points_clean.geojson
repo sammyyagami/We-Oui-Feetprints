@@ -1472,7 +1472,23 @@
         "Latitude": 25.32415294807596,
         "Longitude": 91.71125445623002
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.87849297448183,
+          25.58537035517703
+        ]
+      },
+      "properties": {
+        "OBJECTID": 95,
+        "Name": "Hunni Childhood",
+        "Latitude": 25.58537035517703,
+        "Longitude": 91.87849297448183
+      }
     }
   ],
-  "feetprints_max_id": 94
+  "feetprints_max_id": 95
 }
