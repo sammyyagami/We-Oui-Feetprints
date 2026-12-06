@@ -1408,7 +1408,23 @@
         "Latitude": 25.57496563036813,
         "Longitude": 91.88235855223364
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.98944184886219,
+          25.5876897378
+        ]
+      },
+      "properties": {
+        "OBJECTID": 91,
+        "Name": "Stolen Ginger Ice Tea",
+        "Latitude": 25.5876897378,
+        "Longitude": 91.98944184886219
+      }
     }
   ],
-  "feetprints_max_id": 90
+  "feetprints_max_id": 91
 }
