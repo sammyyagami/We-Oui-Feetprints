@@ -1504,7 +1504,23 @@
         "Latitude": 25.58495133063012,
         "Longitude": 91.87896742596261
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.87670258723317,
+          25.57757252685369
+        ]
+      },
+      "properties": {
+        "OBJECTID": 97,
+        "Name": "Knocking Shit",
+        "Latitude": 25.57757252685369,
+        "Longitude": 91.87670258723317
+      }
     }
   ],
-  "feetprints_max_id": 96
+  "feetprints_max_id": 97
 }
