@@ -1520,7 +1520,23 @@
         "Latitude": 25.57757252685369,
         "Longitude": 91.87670258723317
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8757315195923,
+          25.58408727762827
+        ]
+      },
+      "properties": {
+        "OBJECTID": 98,
+        "Name": "Snacks for Duh Duh",
+        "Latitude": 25.58408727762827,
+        "Longitude": 91.8757315195923
+      }
     }
   ],
-  "feetprints_max_id": 97
+  "feetprints_max_id": 98
 }
