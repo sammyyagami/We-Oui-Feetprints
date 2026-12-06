@@ -1312,7 +1312,23 @@
         "Latitude": 25.57654290073727,
         "Longitude": 91.88001808886338
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.85815274114607,
+          25.57228684254485
+        ]
+      },
+      "properties": {
+        "OBJECTID": 85,
+        "Name": "Good Sauce",
+        "Latitude": 25.57228684254485,
+        "Longitude": 91.85815274114607
+      }
     }
   ],
-  "feetprints_max_id": 84
+  "feetprints_max_id": 85
 }
