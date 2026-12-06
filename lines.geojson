@@ -10881,160 +10881,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            91.878528,
-            25.585448
-          ],
-          [
-            91.878535,
-            25.585446
-          ],
-          [
-            91.878577,
-            25.585432
-          ],
-          [
-            91.87863,
-            25.585412
-          ],
-          [
-            91.87868,
-            25.58538100000001
-          ],
-          [
-            91.87872,
-            25.585354000000002
-          ],
-          [
-            91.87877,
-            25.585346
-          ],
-          [
-            91.878804,
-            25.585345000000004
-          ],
-          [
-            91.87884,
-            25.585358
-          ],
-          [
-            91.87887,
-            25.585384000000005
-          ],
-          [
-            91.878872,
-            25.585361999999996
-          ],
-          [
-            91.878881,
-            25.585334
-          ],
-          [
-            91.87891600000002,
-            25.585247000000003
-          ],
-          [
-            91.878944,
-            25.5851
-          ],
-          [
-            91.87894,
-            25.585009
-          ],
-          [
-            91.878905,
-            25.584907000000005
-          ],
-          [
-            91.878847,
-            25.584796000000004
-          ],
-          [
-            91.87882600000002,
-            25.584758000000004
-          ],
-          [
-            91.878716,
-            25.584563000000003
-          ],
-          [
-            91.878651,
-            25.584443000000007
-          ],
-          [
-            91.878588,
-            25.584328
-          ],
-          [
-            91.87833,
-            25.583927000000006
-          ],
-          [
-            91.878295,
-            25.583875
-          ],
-          [
-            91.878266,
-            25.583828999999998
-          ],
-          [
-            91.878207,
-            25.583768000000003
-          ],
-          [
-            91.878113,
-            25.583671999999996
-          ],
-          [
-            91.878069,
-            25.583608000000005
-          ],
-          [
-            91.878023,
-            25.583515
-          ],
-          [
-            91.877959,
-            25.583359999999995
-          ],
-          [
-            91.877926,
-            25.583256
-          ],
-          [
-            91.877895,
-            25.583249
-          ],
-          [
-            91.877823,
-            25.58321500000001
-          ],
-          [
-            91.878251,
-            25.582525999999998
-          ],
-          [
-            91.878343,
-            25.582404
-          ],
-          [
-            91.87837,
-            25.582341000000003
-          ],
-          [
-            91.87839,
-            25.58223599999999
-          ],
-          [
-            91.878408,
-            25.58213900000001
-          ],
-          [
-            91.878433,
-            25.582021999999995
-          ],
-          [
-            91.878466,
-            25.581935999999995
+            91.87850503431243,
+            25.58187386375715
           ],
           [
             91.878515,
@@ -11173,7 +11021,7 @@
       "properties": {
         "OBJECTID": 35,
         "Name": "Travel network",
-        "Length_m": 976.61
+        "Length_m": 497.95
       }
     },
     {
@@ -11335,6 +11183,208 @@
         "type": "LineString",
         "coordinates": [
           [
+            91.878262,
+            25.581760000000003
+          ],
+          [
+            91.878296,
+            25.581770000000006
+          ],
+          [
+            91.87833207068307,
+            25.58178449418722
+          ],
+          [
+            91.87850503431243,
+            25.58187386375715
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37,
+        "Name": "Travel network",
+        "Length_m": 27.55
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.878528,
+            25.585448
+          ],
+          [
+            91.878535,
+            25.585446
+          ],
+          [
+            91.878577,
+            25.585432
+          ],
+          [
+            91.87863,
+            25.585412
+          ],
+          [
+            91.87868,
+            25.58538100000001
+          ],
+          [
+            91.87872,
+            25.585354000000002
+          ],
+          [
+            91.87877,
+            25.585346
+          ],
+          [
+            91.878804,
+            25.585345000000004
+          ],
+          [
+            91.87884,
+            25.585358
+          ],
+          [
+            91.87887,
+            25.585384000000005
+          ],
+          [
+            91.878872,
+            25.585361999999996
+          ],
+          [
+            91.878881,
+            25.585334
+          ],
+          [
+            91.87891600000002,
+            25.585247000000003
+          ],
+          [
+            91.878944,
+            25.5851
+          ],
+          [
+            91.87894,
+            25.585009
+          ],
+          [
+            91.878905,
+            25.584907000000005
+          ],
+          [
+            91.878847,
+            25.584796000000004
+          ],
+          [
+            91.87882600000002,
+            25.584758000000004
+          ],
+          [
+            91.878716,
+            25.584563000000003
+          ],
+          [
+            91.878651,
+            25.584443000000007
+          ],
+          [
+            91.878588,
+            25.584328
+          ],
+          [
+            91.87833,
+            25.583927000000006
+          ],
+          [
+            91.878295,
+            25.583875
+          ],
+          [
+            91.878266,
+            25.583828999999998
+          ],
+          [
+            91.878207,
+            25.583768000000003
+          ],
+          [
+            91.878113,
+            25.583671999999996
+          ],
+          [
+            91.878069,
+            25.583608000000005
+          ],
+          [
+            91.878023,
+            25.583515
+          ],
+          [
+            91.877959,
+            25.583359999999995
+          ],
+          [
+            91.877926,
+            25.583256
+          ],
+          [
+            91.877895,
+            25.583249
+          ],
+          [
+            91.877823,
+            25.58321500000001
+          ],
+          [
+            91.878251,
+            25.582525999999998
+          ],
+          [
+            91.878343,
+            25.582404
+          ],
+          [
+            91.87837,
+            25.582341000000003
+          ],
+          [
+            91.87839,
+            25.58223599999999
+          ],
+          [
+            91.878408,
+            25.58213900000001
+          ],
+          [
+            91.878433,
+            25.582021999999995
+          ],
+          [
+            91.878466,
+            25.581935999999995
+          ],
+          [
+            91.87850503431243,
+            25.58187386375715
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38,
+        "Name": "Travel network",
+        "Length_m": 478.66
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             91.88181365486535,
             25.66898585974237
           ],
@@ -11445,7 +11495,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 37,
+        "OBJECTID": 39,
         "Name": "Travel network",
         "Length_m": 298.84
       }
@@ -11774,7 +11824,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 38,
+        "OBJECTID": 40,
         "Name": "Travel network",
         "Length_m": 2924.03
       }
@@ -11847,7 +11897,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 39,
+        "OBJECTID": 41,
         "Name": "Travel network",
         "Length_m": 118.5
       }
@@ -11872,7 +11922,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 40,
+        "OBJECTID": 42,
         "Name": "Travel network",
         "Length_m": 14.95
       }
@@ -11901,7 +11951,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 41,
+        "OBJECTID": 43,
         "Name": "Travel network",
         "Length_m": 57.06
       }
@@ -11922,7 +11972,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 42,
+        "OBJECTID": 44,
         "Name": "Travel network",
         "Length_m": 0.64
       }
@@ -12211,7 +12261,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 43,
+        "OBJECTID": 45,
         "Name": "Travel network",
         "Length_m": 759.8
       }
@@ -12232,7 +12282,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 44,
+        "OBJECTID": 46,
         "Name": "Travel network",
         "Length_m": 1.0
       }
@@ -12413,7 +12463,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 45,
+        "OBJECTID": 47,
         "Name": "Travel network",
         "Length_m": 686.54
       }
@@ -12466,7 +12516,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 46,
+        "OBJECTID": 48,
         "Name": "Travel network",
         "Length_m": 228.15
       }
@@ -12591,7 +12641,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 47,
+        "OBJECTID": 49,
         "Name": "Travel network",
         "Length_m": 839.49
       }
@@ -12668,7 +12718,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 48,
+        "OBJECTID": 50,
         "Name": "Travel network",
         "Length_m": 382.53
       }
@@ -12757,7 +12807,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 49,
+        "OBJECTID": 51,
         "Name": "Travel network",
         "Length_m": 615.35
       }
@@ -12794,7 +12844,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 50,
+        "OBJECTID": 52,
         "Name": "Travel network",
         "Length_m": 90.38
       }
@@ -12843,7 +12893,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 51,
+        "OBJECTID": 53,
         "Name": "Travel network",
         "Length_m": 199.72
       }
@@ -12864,7 +12914,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 52,
+        "OBJECTID": 54,
         "Name": "Travel network",
         "Length_m": 0.2
       }
@@ -12933,7 +12983,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 53,
+        "OBJECTID": 55,
         "Name": "Travel network",
         "Length_m": 489.46
       }
@@ -13006,7 +13056,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 54,
+        "OBJECTID": 56,
         "Name": "Travel network",
         "Length_m": 319.16
       }
@@ -13063,7 +13113,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 55,
+        "OBJECTID": 57,
         "Name": "Travel network",
         "Length_m": 276.69
       }
@@ -13128,7 +13178,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 56,
+        "OBJECTID": 58,
         "Name": "Travel network",
         "Length_m": 377.71
       }
@@ -13265,7 +13315,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 57,
+        "OBJECTID": 59,
         "Name": "Travel network",
         "Length_m": 519.74
       }
@@ -13402,7 +13452,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 58,
+        "OBJECTID": 60,
         "Name": "Travel network",
         "Length_m": 451.79
       }
@@ -13423,7 +13473,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 59,
+        "OBJECTID": 61,
         "Name": "Travel network",
         "Length_m": 0.42
       }
@@ -13628,7 +13678,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 60,
+        "OBJECTID": 62,
         "Name": "Travel network",
         "Length_m": 2696.71
       }
@@ -13701,7 +13751,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 61,
+        "OBJECTID": 63,
         "Name": "Travel network",
         "Length_m": 367.75
       }
@@ -13762,7 +13812,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 62,
+        "OBJECTID": 64,
         "Name": "Travel network",
         "Length_m": 278.12
       }
@@ -13783,7 +13833,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 63,
+        "OBJECTID": 65,
         "Name": "Travel network",
         "Length_m": 0.47
       }
@@ -13984,7 +14034,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 64,
+        "OBJECTID": 66,
         "Name": "Travel network",
         "Length_m": 434.29
       }
@@ -14369,7 +14419,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 65,
+        "OBJECTID": 67,
         "Name": "Travel network",
         "Length_m": 760.18
       }
@@ -14590,7 +14640,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 66,
+        "OBJECTID": 68,
         "Name": "Travel network",
         "Length_m": 1747.62
       }
@@ -14663,7 +14713,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 67,
+        "OBJECTID": 69,
         "Name": "Travel network",
         "Length_m": 123.41
       }
@@ -14684,7 +14734,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 68,
+        "OBJECTID": 70,
         "Name": "Travel network",
         "Length_m": 0.43
       }
@@ -14909,7 +14959,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 69,
+        "OBJECTID": 71,
         "Name": "Travel network",
         "Length_m": 900.42
       }
@@ -14958,7 +15008,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 70,
+        "OBJECTID": 72,
         "Name": "Travel network",
         "Length_m": 212.69
       }
@@ -14979,7 +15029,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 71,
+        "OBJECTID": 73,
         "Name": "Travel network",
         "Length_m": 0.59
       }
@@ -15004,7 +15054,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 72,
+        "OBJECTID": 74,
         "Name": "Travel network",
         "Length_m": 31.13
       }
@@ -15061,7 +15111,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 73,
+        "OBJECTID": 75,
         "Name": "Travel network",
         "Length_m": 94.28
       }
@@ -15106,7 +15156,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 74,
+        "OBJECTID": 76,
         "Name": "Travel network",
         "Length_m": 106.41
       }
@@ -15247,7 +15297,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 75,
+        "OBJECTID": 77,
         "Name": "Travel network",
         "Length_m": 432.85
       }
@@ -15268,7 +15318,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 76,
+        "OBJECTID": 78,
         "Name": "Travel network",
         "Length_m": 0.92
       }
@@ -15309,7 +15359,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 77,
+        "OBJECTID": 79,
         "Name": "Travel network",
         "Length_m": 225.45
       }
@@ -15358,7 +15408,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 78,
+        "OBJECTID": 80,
         "Name": "Travel network",
         "Length_m": 146.21
       }
@@ -15379,7 +15429,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 79,
+        "OBJECTID": 81,
         "Name": "Travel network",
         "Length_m": 0.01
       }
@@ -15432,7 +15482,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 80,
+        "OBJECTID": 82,
         "Name": "Travel network",
         "Length_m": 178.22
       }
@@ -15817,7 +15867,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 81,
+        "OBJECTID": 83,
         "Name": "Travel network",
         "Length_m": 2495.7
       }
@@ -15874,7 +15924,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 82,
+        "OBJECTID": 84,
         "Name": "Travel network",
         "Length_m": 317.61
       }
@@ -15895,7 +15945,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 83,
+        "OBJECTID": 85,
         "Name": "Travel network",
         "Length_m": 1.63
       }
@@ -16008,7 +16058,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 84,
+        "OBJECTID": 86,
         "Name": "Travel network",
         "Length_m": 592.77
       }
@@ -16213,7 +16263,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 85,
+        "OBJECTID": 87,
         "Name": "Travel network",
         "Length_m": 687.92
       }
@@ -16234,7 +16284,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 86,
+        "OBJECTID": 88,
         "Name": "Travel network",
         "Length_m": 0.42
       }
@@ -16299,7 +16349,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 87,
+        "OBJECTID": 89,
         "Name": "Travel network",
         "Length_m": 145.56
       }
@@ -16736,7 +16786,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 88,
+        "OBJECTID": 90,
         "Name": "Travel network",
         "Length_m": 1394.92
       }
@@ -16781,7 +16831,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 89,
+        "OBJECTID": 91,
         "Name": "Travel network",
         "Length_m": 193.87
       }
@@ -16822,7 +16872,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 90,
+        "OBJECTID": 92,
         "Name": "Travel network",
         "Length_m": 195.89
       }
@@ -16843,7 +16893,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 91,
+        "OBJECTID": 93,
         "Name": "Travel network",
         "Length_m": 0.3
       }
@@ -16936,7 +16986,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 92,
+        "OBJECTID": 94,
         "Name": "Travel network",
         "Length_m": 174.12
       }
@@ -17041,7 +17091,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 93,
+        "OBJECTID": 95,
         "Name": "Travel network",
         "Length_m": 611.79
       }
@@ -17326,7 +17376,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 94,
+        "OBJECTID": 96,
         "Name": "Travel network",
         "Length_m": 872.07
       }
@@ -17531,7 +17581,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 95,
+        "OBJECTID": 97,
         "Name": "Travel network",
         "Length_m": 1041.81
       }
@@ -17568,7 +17618,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 96,
+        "OBJECTID": 98,
         "Name": "Travel network",
         "Length_m": 97.51
       }
@@ -17597,7 +17647,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 97,
+        "OBJECTID": 99,
         "Name": "Travel network",
         "Length_m": 62.64
       }
@@ -17686,7 +17736,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 98,
+        "OBJECTID": 100,
         "Name": "Travel network",
         "Length_m": 912.8
       }
@@ -17707,7 +17757,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 99,
+        "OBJECTID": 101,
         "Name": "Travel network",
         "Length_m": 0.27
       }
@@ -17740,7 +17790,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 100,
+        "OBJECTID": 102,
         "Name": "Travel network",
         "Length_m": 86.85
       }
@@ -17785,7 +17835,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 101,
+        "OBJECTID": 103,
         "Name": "Travel network",
         "Length_m": 111.86
       }
@@ -17806,7 +17856,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 102,
+        "OBJECTID": 104,
         "Name": "Travel network",
         "Length_m": 0.47
       }
@@ -17839,7 +17889,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 103,
+        "OBJECTID": 105,
         "Name": "Travel network",
         "Length_m": 105.25
       }
@@ -17904,7 +17954,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 104,
+        "OBJECTID": 106,
         "Name": "Travel network",
         "Length_m": 331.18
       }
@@ -17973,7 +18023,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 105,
+        "OBJECTID": 107,
         "Name": "Travel network",
         "Length_m": 197.73
       }
@@ -18006,7 +18056,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 106,
+        "OBJECTID": 108,
         "Name": "Travel network",
         "Length_m": 28.91
       }
@@ -18475,7 +18525,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 107,
+        "OBJECTID": 109,
         "Name": "Travel network",
         "Length_m": 4356.42
       }
@@ -18496,7 +18546,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 108,
+        "OBJECTID": 110,
         "Name": "Travel network",
         "Length_m": 0.31
       }
@@ -18517,7 +18567,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 109,
+        "OBJECTID": 111,
         "Name": "Travel network",
         "Length_m": 0.01
       }
@@ -19918,7 +19968,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 110,
+        "OBJECTID": 112,
         "Name": "Travel network",
         "Length_m": 18968.67
       }
@@ -19939,7 +19989,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 111,
+        "OBJECTID": 113,
         "Name": "Travel network",
         "Length_m": 0.0
       }
@@ -19992,7 +20042,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 112,
+        "OBJECTID": 114,
         "Name": "Travel network",
         "Length_m": 145.63
       }
@@ -20165,7 +20215,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 113,
+        "OBJECTID": 115,
         "Name": "Travel network",
         "Length_m": 748.83
       }
@@ -20242,7 +20292,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 114,
+        "OBJECTID": 116,
         "Name": "Travel network",
         "Length_m": 645.18
       }
@@ -20551,7 +20601,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 115,
+        "OBJECTID": 117,
         "Name": "Travel network",
         "Length_m": 744.52
       }
@@ -20616,7 +20666,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 116,
+        "OBJECTID": 118,
         "Name": "Travel network",
         "Length_m": 563.73
       }
@@ -23505,7 +23555,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 117,
+        "OBJECTID": 119,
         "Name": "Travel network",
         "Length_m": 14268.94
       }
@@ -23762,7 +23812,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 118,
+        "OBJECTID": 120,
         "Name": "Travel network",
         "Length_m": 786.94
       }
@@ -25347,7 +25397,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 119,
+        "OBJECTID": 121,
         "Name": "Travel network",
         "Length_m": 6016.35
       }

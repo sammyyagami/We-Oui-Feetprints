@@ -1536,7 +1536,23 @@
         "Latitude": 25.58408727762827,
         "Longitude": 91.8757315195923
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8782392747002,
+          25.58182741644565
+        ]
+      },
+      "properties": {
+        "OBJECTID": 99,
+        "Name": "Travis Haircut",
+        "Latitude": 25.58182741644565,
+        "Longitude": 91.8782392747002
+      }
     }
   ],
-  "feetprints_max_id": 98
+  "feetprints_max_id": 99
 }
