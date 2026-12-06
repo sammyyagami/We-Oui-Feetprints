@@ -1344,7 +1344,23 @@
         "Latitude": 25.55972292365898,
         "Longitude": 91.90825830964242
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9147445,
+          25.5696093
+        ]
+      },
+      "properties": {
+        "OBJECTID": 87,
+        "Name": "La Khaum",
+        "Latitude": 25.5696093,
+        "Longitude": 91.9147445
+      }
     }
   ],
-  "feetprints_max_id": 86
+  "feetprints_max_id": 87
 }
