@@ -1488,7 +1488,23 @@
         "Latitude": 25.58537035517703,
         "Longitude": 91.87849297448183
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.87896742596261,
+          25.58495133063012
+        ]
+      },
+      "properties": {
+        "OBJECTID": 96,
+        "Name": "Dry Muri",
+        "Latitude": 25.58495133063012,
+        "Longitude": 91.87896742596261
+      }
     }
   ],
-  "feetprints_max_id": 95
+  "feetprints_max_id": 96
 }
