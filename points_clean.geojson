@@ -1360,7 +1360,23 @@
         "Latitude": 25.5696093,
         "Longitude": 91.9147445
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89736498212496,
+          25.56936466822062
+        ]
+      },
+      "properties": {
+        "OBJECTID": 88,
+        "Name": "Cheap Bang",
+        "Latitude": 25.56936466822062,
+        "Longitude": 91.89736498212496
+      }
     }
   ],
-  "feetprints_max_id": 87
+  "feetprints_max_id": 88
 }
