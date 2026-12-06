@@ -1552,7 +1552,23 @@
         "Latitude": 25.58182741644565,
         "Longitude": 91.8782392747002
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90109062418674,
+          25.56892730759331
+        ]
+      },
+      "properties": {
+        "OBJECTID": 100,
+        "Name": "Iaida cake",
+        "Latitude": 25.56892730759331,
+        "Longitude": 91.90109062418674
+      }
     }
   ],
-  "feetprints_max_id": 99
+  "feetprints_max_id": 100
 }
