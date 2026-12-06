@@ -1312,22 +1312,6 @@
         "Latitude": 25.57654290073727,
         "Longitude": 91.88001808886338
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          92.05924212385071,
-          25.56719239924227
-        ]
-      },
-      "properties": {
-        "OBJECTID": 83,
-        "Name": "Untitled placemark",
-        "Latitude": 25.56719239924227,
-        "Longitude": 92.05924212385071
-      }
     }
   ],
   "feetprints_max_id": 84
