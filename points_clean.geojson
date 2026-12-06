@@ -1328,7 +1328,23 @@
         "Latitude": 25.57228684254485,
         "Longitude": 91.85815274114607
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90825830964242,
+          25.55972292365898
+        ]
+      },
+      "properties": {
+        "OBJECTID": 86,
+        "Name": "Artist's Orgasm",
+        "Latitude": 25.55972292365898,
+        "Longitude": 91.90825830964242
+      }
     }
   ],
-  "feetprints_max_id": 85
+  "feetprints_max_id": 86
 }
