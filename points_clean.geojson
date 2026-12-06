@@ -1456,7 +1456,23 @@
         "Latitude": 25.59292503787113,
         "Longitude": 91.94114353235533
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.71125445623002,
+          25.32415294807596
+        ]
+      },
+      "properties": {
+        "OBJECTID": 94,
+        "Name": "Office Break",
+        "Latitude": 25.32415294807596,
+        "Longitude": 91.71125445623002
+      }
     }
   ],
-  "feetprints_max_id": 93
+  "feetprints_max_id": 94
 }
