@@ -1568,7 +1568,23 @@
         "Latitude": 25.56892730759331,
         "Longitude": 91.90109062418674
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.87966814149323,
+          25.57844244107554
+        ]
+      },
+      "properties": {
+        "OBJECTID": 101,
+        "Name": "Over-friendly Bye Bye",
+        "Latitude": 25.57844244107554,
+        "Longitude": 91.87966814149323
+      }
     }
   ],
-  "feetprints_max_id": 100
+  "feetprints_max_id": 101
 }
