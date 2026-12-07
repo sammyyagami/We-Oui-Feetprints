@@ -1584,7 +1584,23 @@
         "Latitude": 25.57844244107554,
         "Longitude": 91.87966814149323
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88221750680566,
+          25.57620099265272
+        ]
+      },
+      "properties": {
+        "OBJECTID": 102,
+        "Name": "pearl tea",
+        "Latitude": 25.57620099265272,
+        "Longitude": 91.88221750680566
+      }
     }
   ],
-  "feetprints_max_id": 101
+  "feetprints_max_id": 102
 }
