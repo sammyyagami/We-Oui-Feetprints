@@ -1600,7 +1600,23 @@
         "Latitude": 25.57620099265272,
         "Longitude": 91.88221750680566
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.88769144427063,
+          25.57015922254425
+        ]
+      },
+      "properties": {
+        "OBJECTID": 103,
+        "Name": "thisisjustatest",
+        "Latitude": 25.57015922254425,
+        "Longitude": 91.88769144427063
+      }
     }
   ],
-  "feetprints_max_id": 102
+  "feetprints_max_id": 103
 }
