@@ -1616,7 +1616,23 @@
         "Latitude": 25.61223351804933,
         "Longitude": 91.90015853793254
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.89930260198818,
+          25.60845367188212
+        ]
+      },
+      "properties": {
+        "OBJECTID": 106,
+        "Name": "no potato",
+        "Latitude": 25.60845367188212,
+        "Longitude": 91.89930260198818
+      }
     }
   ],
-  "feetprints_max_id": 105
+  "feetprints_max_id": 106
 }
