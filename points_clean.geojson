@@ -1632,7 +1632,23 @@
         "Latitude": 25.60845367188212,
         "Longitude": 91.89930260198818
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8997349,
+          25.5653246
+        ]
+      },
+      "properties": {
+        "OBJECTID": 107,
+        "Name": "sumaccccc",
+        "Latitude": 25.5653246,
+        "Longitude": 91.8997349
+      }
     }
   ],
-  "feetprints_max_id": 106
+  "feetprints_max_id": 107
 }
